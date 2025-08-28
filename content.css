@@ -1,0 +1,34 @@
+.ai-reply-button {
+  background-color: #1a73e8;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  user-select: none;
+  box-shadow: 0 1px 2px rgba(0,0,0,.2);
+  transition: background .18s, transform .12s, box-shadow .18s;
+  margin-right: 8px;
+}
+
+.ai-reply-button:hover {
+  background-color: #155ab6;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 6px rgba(0,0,0,.15);
+}
+
+.ai-reply-button:disabled,
+.ai-reply-button[disabled] {
+  background: #cccccc !important;
+  color: #666666 !important;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+  opacity: .75;
+}

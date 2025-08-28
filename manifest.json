@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "EmailReply Generator",
+  "version": "1.0",
+  "description": "Generate AI-powered replies inside Gmail",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://mail.google.com/*",
+    "http://localhost:9093/api/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "EmailReply Generator",
+    "default_icon": {
+      "16": "Email_extensions.png",
+      "48": "Email_extensions.png",
+      "128": "Email_extensions.png"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["Email_extensions.png"],
+      "matches": ["https://mail.google.com/*"]
+    }
+  ]
+}
